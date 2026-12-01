@@ -1,202 +1,136 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="100%" height="100%">
   <defs>
-    <!-- Sky Gradients -->
     <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#2a3547"/>
-      <stop offset="25%" stop-color="#4f1d2a"/>
-      <stop offset="50%" stop-color="#8d1f2f"/>
-      <stop offset="80%" stop-color="#b22b3d"/>
-      <stop offset="100%" stop-color="#5b111a"/>
+      <stop offset="0%" stop-color="#1c2433"/>
+      <stop offset="15%" stop-color="#3a1922"/>
+      <stop offset="35%" stop-color="#6e1624"/>
+      <stop offset="60%" stop-color="#b22234"/>
+      <stop offset="85%" stop-color="#881522"/>
+      <stop offset="100%" stop-color="#2a070c"/>
     </linearGradient>
-
-    <!-- Moon Gradients -->
-    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
-      <stop offset="0%" stop-color="#fcf4d4" stop-opacity="1"/>
-      <stop offset="70%" stop-color="#f5e1ab" stop-opacity="1"/>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#fdf6d8" stop-opacity="0.8"/>
+      <stop offset="60%" stop-color="#f5e1ab" stop-opacity="0.4"/>
       <stop offset="100%" stop-color="#e9b78a" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="moonSurface" cx="50%" cy="50%" r="50%" fx="40%" fy="40%">
-      <stop offset="0%" stop-color="#fffbe8"/>
-      <stop offset="60%" stop-color="#fce8b8"/>
-      <stop offset="100%" stop-color="#e8be7f"/>
+    <radialGradient id="sunSurface" cx="48%" cy="48%" r="50%" fx="45%" fy="45%">
+      <stop offset="0%" stop-color="#fffdf0"/>
+      <stop offset="60%" stop-color="#fcebc5"/>
+      <stop offset="85%" stop-color="#f2d192"/>
+      <stop offset="100%" stop-color="#e0ab6a"/>
     </radialGradient>
-
-    <!-- Cloud Gradients -->
-    <linearGradient id="cloudTopDark" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#2a0a10"/>
-      <stop offset="100%" stop-color="#6e1320"/>
+    <linearGradient id="cloudDarkRed" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4a0e16"/>
+      <stop offset="100%" stop-color="#1f0408"/>
     </linearGradient>
-    <linearGradient id="cloudTopRed" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#d62c3c"/>
-      <stop offset="100%" stop-color="#8e1322"/>
+    <linearGradient id="cloudBrightRed" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d63447"/>
+      <stop offset="100%" stop-color="#8a1322"/>
     </linearGradient>
     <linearGradient id="cloudMidRed" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#b82034"/>
-      <stop offset="100%" stop-color="#590b16"/>
+      <stop offset="0%" stop-color="#a81a2d"/>
+      <stop offset="100%" stop-color="#5c0a14"/>
     </linearGradient>
-    <linearGradient id="cloudBright" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#e83e4d"/>
-      <stop offset="100%" stop-color="#9c1727"/>
-    </linearGradient>
-
-    <!-- Mountain Gradients -->
     <linearGradient id="mountainFar" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#7e2231"/>
-      <stop offset="100%" stop-color="#4b101c"/>
+      <stop offset="0%" stop-color="#7b1a28"/>
+      <stop offset="100%" stop-color="#3d0810"/>
     </linearGradient>
     <linearGradient id="mountainMid" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#48111b"/>
-      <stop offset="100%" stop-color="#24050a"/>
+      <stop offset="0%" stop-color="#4f0d17"/>
+      <stop offset="100%" stop-color="#1c0306"/>
     </linearGradient>
     <linearGradient id="mistGradient" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#d15262" stop-opacity="0.4"/>
+      <stop offset="0%" stop-color="#c74356" stop-opacity="0.3"/>
       <stop offset="100%" stop-color="#6d1724" stop-opacity="0"/>
     </linearGradient>
-
-    <!-- Foreground Gradients -->
-    <linearGradient id="foregroundRock" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#1c0a0e"/>
-      <stop offset="100%" stop-color="#080102"/>
+    <linearGradient id="rockDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a0508"/>
+      <stop offset="100%" stop-color="#050102"/>
     </linearGradient>
-    
-    <!-- Vignette -->
-    <radialGradient id="vignette" cx="50%" cy="50%" r="70%" fx="50%" fy="50%">
-      <stop offset="50%" stop-color="#000" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#000" stop-opacity="0.6"/>
+    <linearGradient id="rockMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2d080d"/>
+      <stop offset="100%" stop-color="#0a0102"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="50%" cy="50%" r="75%" fx="50%" fy="50%">
+      <stop offset="60%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.7"/>
     </radialGradient>
   </defs>
 
-  <!-- Base Sky Background -->
   <rect width="1920" height="1080" fill="url(#skyGradient)"/>
 
-  <!-- The Moon / Sun -->
-  <g id="celestial-body">
-    <circle cx="980" cy="380" r="280" fill="url(#moonGlow)" opacity="0.6"/>
-    <circle cx="980" cy="380" r="250" fill="url(#moonSurface)"/>
-    
-    <!-- Moon Details / Shadow bands -->
-    <path d="M 740 380 Q 850 360 980 390 T 1220 370 L 1220 400 Q 1050 430 850 400 T 740 410 Z" fill="#d6a67a" opacity="0.2"/>
-    <path d="M 760 450 Q 900 420 1050 460 T 1210 430 L 1210 470 Q 1000 510 850 470 T 750 490 Z" fill="#d6a67a" opacity="0.15"/>
-    <path d="M 800 300 Q 950 280 1080 310 T 1200 290 L 1200 320 Q 1050 350 900 320 T 790 340 Z" fill="#fdf8e3" opacity="0.3"/>
+  <g id="celestial-layer">
+    <circle cx="980" cy="410" r="300" fill="url(#sunGlow)"/>
+    <circle cx="980" cy="410" r="260" fill="url(#sunSurface)"/>
+    <path d="M 720 380 Q 850 360 980 390 T 1240 370 L 1240 400 Q 1050 430 850 400 T 720 410 Z" fill="#d6a67a" opacity="0.15"/>
+    <path d="M 740 460 Q 880 430 1030 470 T 1220 440 L 1220 480 Q 1000 520 850 480 T 730 500 Z" fill="#d6a67a" opacity="0.1"/>
   </g>
 
-  <!-- Background Clouds (Top) -->
-  <g id="background-clouds">
-    <!-- Far Top Left Dark Clouds -->
-    <path d="M 0 0 L 400 0 L 350 80 Q 300 60 250 120 Q 150 100 100 160 L 0 180 Z" fill="#2a0a10" opacity="0.8"/>
-    
-    <!-- Top Left Red Streaks -->
-    <path d="M 0 50 Q 100 60 180 40 L 250 80 Q 150 100 80 150 L 0 160 Z" fill="#8e1322" opacity="0.7"/>
-    <path d="M 50 100 Q 150 120 220 90 L 280 130 Q 180 160 100 200 L 0 220 Z" fill="#d62c3c" opacity="0.6"/>
-    <path d="M 10 150 Q 120 170 200 140 L 300 180 Q 150 220 50 260 L 0 270 Z" fill="#b82034" opacity="0.8"/>
-    
-    <!-- Mid Left Bright Red Clouds -->
-    <path d="M 0 280 Q 80 250 150 280 T 300 270 L 350 310 Q 200 340 100 380 L 0 400 Z" fill="#e83e4d" opacity="0.7"/>
-    
-    <!-- Top Right Dark Clouds -->
-    <path d="M 1920 0 L 1500 0 Q 1600 80 1550 150 Q 1700 100 1800 160 L 1920 120 Z" fill="#3b0d14" opacity="0.9"/>
-    
-    <!-- Top Right Red Clouds -->
-    <path d="M 1920 150 Q 1800 180 1750 140 L 1600 200 Q 1700 250 1800 220 T 1920 260 Z" fill="#8e1322" opacity="0.8"/>
-    
-    <!-- Mid Right Red Clouds Blocking Moon -->
-    <path d="M 1200 200 Q 1300 180 1400 220 T 1600 200 L 1700 260 Q 1500 300 1300 280 T 1150 320 Z" fill="#b82034" opacity="0.6"/>
-    <path d="M 1300 250 Q 1450 230 1550 280 T 1750 250 L 1800 320 Q 1600 350 1400 320 T 1250 360 Z" fill="#d62c3c" opacity="0.5"/>
-    
-    <!-- Right Side Big Dark Red Cloud Formations -->
-    <path d="M 1920 300 Q 1750 280 1650 330 Q 1550 350 1500 300 L 1450 400 Q 1600 420 1750 380 T 1920 420 Z" fill="#590b16" opacity="0.9"/>
-    <path d="M 1920 400 Q 1800 380 1700 420 Q 1600 440 1500 400 L 1550 480 Q 1700 500 1850 460 T 1920 480 Z" fill="#7e2231" opacity="0.8"/>
-    
-    <!-- Central Clouds Around Moon -->
-    <path d="M 700 250 Q 800 230 900 260 T 1100 250 L 1150 300 Q 950 320 800 290 T 650 310 Z" fill="#d62c3c" opacity="0.4"/>
-    <path d="M 750 320 Q 850 300 950 340 T 1100 320 L 1150 380 Q 950 400 850 360 T 700 380 Z" fill="#e83e4d" opacity="0.3"/>
+  <g id="bg-clouds">
+    <path d="M 0 0 L 450 0 Q 400 60 350 100 Q 280 60 200 140 Q 120 100 0 180 Z" fill="#1c0408"/>
+    <path d="M 0 80 Q 120 100 200 70 L 280 120 Q 180 160 80 200 L 0 220 Z" fill="#6e1624" opacity="0.8"/>
+    <path d="M 0 160 Q 150 180 250 140 L 350 200 Q 200 250 100 280 L 0 300 Z" fill="#a81a2d" opacity="0.6"/>
+    <path d="M 0 260 Q 100 220 200 260 T 380 240 L 420 300 Q 250 340 120 380 L 0 400 Z" fill="#d63447" opacity="0.7"/>
+    <path d="M 50 350 Q 180 320 280 360 L 350 420 Q 200 460 100 500 L 0 520 Z" fill="#a81a2d" opacity="0.8"/>
+    <path d="M 1920 0 L 1400 0 Q 1500 80 1450 160 Q 1650 100 1800 180 L 1920 140 Z" fill="#2d080d"/>
+    <path d="M 1920 120 Q 1800 160 1700 120 L 1550 200 Q 1700 260 1850 240 T 1920 280 Z" fill="#6e1624" opacity="0.9"/>
+    <path d="M 1920 240 Q 1800 220 1700 280 Q 1600 320 1500 290 L 1550 380 Q 1700 400 1850 350 T 1920 400 Z" fill="#a81a2d" opacity="0.8"/>
+    <path d="M 1920 380 Q 1800 350 1650 420 Q 1550 450 1450 410 L 1520 500 Q 1700 520 1850 460 T 1920 500 Z" fill="#5c0a14" opacity="0.9"/>
+    <path d="M 600 220 Q 750 190 900 240 T 1200 210 L 1280 280 Q 1000 320 800 280 T 550 300 Z" fill="#a81a2d" opacity="0.4"/>
+    <path d="M 700 300 Q 850 270 1000 320 T 1250 290 L 1300 370 Q 1000 410 850 360 T 650 380 Z" fill="#d63447" opacity="0.3"/>
   </g>
 
-  <!-- Distant Mountains -->
   <g id="distant-mountains">
-    <path d="M 0 650 L 150 550 L 300 600 L 450 520 L 600 580 L 750 500 L 900 580 L 1050 530 L 1200 620 L 1350 560 L 1500 640 L 1650 550 L 1800 600 L 1920 540 L 1920 700 L 0 700 Z" fill="url(#mountainFar)" opacity="0.8"/>
-    
-    <path d="M 0 680 L 200 620 L 400 660 L 550 590 L 700 650 L 850 580 L 1000 660 L 1150 600 L 1300 680 L 1450 610 L 1600 670 L 1750 600 L 1920 660 L 1920 750 L 0 750 Z" fill="url(#mountainMid)" opacity="0.9"/>
-    
-    <!-- Midground Mist/Haze -->
-    <path d="M 0 720 Q 300 680 600 720 T 1200 700 T 1920 730 L 1920 780 Q 1500 740 1000 780 T 0 760 Z" fill="url(#mistGradient)"/>
-    <path d="M 0 760 Q 400 730 800 760 T 1600 740 L 1920 770 L 1920 800 L 0 800 Z" fill="#6d1724" opacity="0.4"/>
+    <path d="M 0 680 L 180 580 L 350 640 L 520 550 L 700 630 L 850 540 L 1050 650 L 1200 570 L 1380 660 L 1550 590 L 1750 670 L 1920 590 L 1920 760 L 0 760 Z" fill="url(#mountainFar)"/>
+    <path d="M 0 730 L 250 660 L 450 710 L 600 620 L 800 700 L 1000 630 L 1150 720 L 1350 640 L 1550 730 L 1700 660 L 1920 720 L 1920 820 L 0 820 Z" fill="url(#mountainMid)"/>
+    <path d="M 0 770 Q 300 730 600 770 T 1200 750 T 1920 780 L 1920 840 Q 1500 800 1000 840 T 0 820 Z" fill="url(#mistGradient)"/>
+    <path d="M 0 820 Q 400 780 800 820 T 1600 790 L 1920 830 L 1920 880 L 0 880 Z" fill="#3d0810" opacity="0.6"/>
   </g>
 
-  <!-- Midground Mountains and Terrain -->
-  <g id="midground-terrain">
-    <path d="M 0 800 L 200 750 L 350 780 L 500 720 L 700 780 L 900 730 L 1100 790 L 1300 740 L 1500 790 L 1700 730 L 1920 780 L 1920 850 L 0 850 Z" fill="#2d080d"/>
-    
-    <!-- Lower Mist Layers -->
-    <path d="M 0 850 Q 300 820 600 850 T 1200 830 T 1920 860 L 1920 890 Q 1500 860 1000 890 T 0 870 Z" fill="#48111b" opacity="0.6"/>
+  <g id="midground">
+    <path d="M 0 880 L 200 810 L 400 850 L 600 780 L 850 840 L 1050 790 L 1250 850 L 1450 790 L 1650 840 L 1920 780 L 1920 920 L 0 920 Z" fill="#1f0408"/>
+    <path d="M 0 910 Q 350 870 700 910 T 1400 880 T 1920 920 L 1920 960 Q 1400 920 800 960 T 0 940 Z" fill="#120205"/>
   </g>
 
-  <!-- Foreground Layers (Bottom Clouds/Hills) -->
-  <g id="foreground-clouds">
-    <!-- Large Left Cloud Mass -->
-    <path d="M 0 900 Q 100 850 250 880 T 450 840 Q 550 870 650 850 L 700 920 Q 400 950 200 1000 L 0 1020 Z" fill="#3b0d14"/>
-    
-    <!-- Large Right Cloud Mass -->
-    <path d="M 1920 850 Q 1800 840 1700 880 T 1500 850 Q 1400 890 1300 870 L 1250 940 Q 1500 960 1700 940 T 1920 980 Z" fill="#2a070c"/>
-    
-    <!-- Central lower clouds framing the figure -->
-    <path d="M 500 920 Q 700 880 900 910 T 1200 890 Q 1350 920 1450 900 L 1500 970 Q 1200 990 900 960 T 500 980 Z" fill="#1c0407"/>
+  <g id="fg-clouds">
+    <path d="M 0 950 Q 150 900 300 940 T 600 900 Q 750 940 850 920 L 950 980 Q 500 1020 200 1050 L 0 1080 Z" fill="#2d080d"/>
+    <path d="M 1920 900 Q 1750 880 1600 940 T 1300 920 Q 1200 980 1150 1000 L 1350 1080 L 1920 1080 Z" fill="#1a0508"/>
   </g>
 
-  <!-- Foreground Rocks -->
   <g id="foreground-rocks">
-    <!-- Main Base Rock Formation -->
-    <path d="M 0 1080 L 0 950 L 150 880 L 300 920 L 450 850 L 600 890 L 750 830 L 900 870 L 1050 820 L 1150 850 L 1250 880 L 1400 840 L 1550 890 L 1700 860 L 1920 920 L 1920 1080 Z" fill="url(#foregroundRock)"/>
-    
-    <!-- Detailed Rock Outcroppings -->
-    <path d="M 400 1080 L 450 960 L 520 930 L 600 980 L 680 920 L 780 950 L 850 890 L 950 940 L 1050 880 L 1150 920 L 1250 960 L 1350 920 L 1450 980 L 1600 940 L 1750 1000 L 1920 960 L 1920 1080 Z" fill="#0d0305"/>
-    
-    <!-- Central Rock where figure stands -->
-    <path d="M 650 980 L 750 920 L 850 950 L 950 910 L 1100 940 L 1200 980 L 1150 1080 L 700 1080 Z" fill="#0a0102"/>
-    
-    <!-- Highlights on rocks (catching ambient red light) -->
-    <path d="M 450 960 L 520 930 L 550 960 L 480 990 Z" fill="#250c11" opacity="0.6"/>
-    <path d="M 680 920 L 780 950 L 750 980 L 650 960 Z" fill="#250c11" opacity="0.6"/>
-    <path d="M 850 890 L 950 940 L 920 970 L 820 930 Z" fill="#250c11" opacity="0.6"/>
-    <path d="M 1050 880 L 1150 920 L 1100 960 L 1000 920 Z" fill="#250c11" opacity="0.6"/>
-    
-    <!-- Red vegetation/flowers on rocks -->
-    <path d="M 520 970 Q 560 960 580 980 Q 540 990 520 970 Z" fill="#8a1421" opacity="0.7"/>
-    <path d="M 780 960 Q 820 940 850 970 Q 800 980 780 960 Z" fill="#8a1421" opacity="0.7"/>
-    <path d="M 920 980 Q 960 960 1000 990 Q 950 1000 920 980 Z" fill="#8a1421" opacity="0.7"/>
-    <path d="M 1150 980 Q 1200 960 1250 990 Q 1180 1020 1150 980 Z" fill="#8a1421" opacity="0.7"/>
-    <path d="M 300 950 Q 350 930 380 960 Q 330 970 300 950 Z" fill="#8a1421" opacity="0.5"/>
-    
-    <!-- Grass/Plants at bottom edge -->
-    <path d="M 1600 1080 L 1580 1020 L 1590 1060 L 1610 1000 L 1620 1050 L 1640 1030 L 1650 1080 Z" fill="#0a0102"/>
-    <path d="M 100 1080 L 120 1030 L 140 1060 L 160 1010 L 180 1050 L 200 1040 L 220 1080 Z" fill="#0a0102"/>
+    <path d="M 0 1080 L 0 980 L 150 930 L 350 980 L 500 910 L 650 960 L 800 890 L 950 940 L 1100 880 L 1250 930 L 1400 890 L 1550 950 L 1750 900 L 1920 970 L 1920 1080 Z" fill="url(#rockDark)"/>
+    <path d="M 400 1080 L 450 1000 L 550 970 L 650 1020 L 750 950 L 850 990 L 950 920 L 1050 970 L 1150 990 L 1250 950 L 1350 1000 L 1450 960 L 1600 1020 L 1750 980 L 1920 1030 L 1920 1080 Z" fill="url(#rockMid)"/>
+    <path d="M 600 1080 L 700 960 L 800 930 L 900 950 L 1000 920 L 1120 960 L 1200 1000 L 1150 1080 Z" fill="#0a0102"/>
+    <path d="M 700 960 L 800 930 L 850 950 L 750 990 Z" fill="#250c11" opacity="0.5"/>
+    <path d="M 900 950 L 1000 920 L 1050 940 L 950 980 Z" fill="#250c11" opacity="0.5"/>
+    <path d="M 500 980 L 600 950 L 620 970 L 520 1010 Z" fill="#250c11" opacity="0.4"/>
+    <path d="M 1250 980 L 1350 960 L 1380 990 L 1280 1020 Z" fill="#250c11" opacity="0.4"/>
+    <path d="M 580 1000 Q 620 980 650 1010 Q 600 1030 580 1000 Z" fill="#8a1322" opacity="0.8"/>
+    <path d="M 820 970 Q 860 950 890 980 Q 840 1000 820 970 Z" fill="#8a1322" opacity="0.8"/>
+    <path d="M 980 980 Q 1020 960 1050 990 Q 1000 1020 980 980 Z" fill="#8a1322" opacity="0.7"/>
+    <path d="M 350 1010 Q 380 990 410 1010 Q 370 1030 350 1010 Z" fill="#8a1322" opacity="0.6"/>
+    <path d="M 1600 1080 L 1580 1030 L 1600 1050 L 1620 1010 L 1630 1060 L 1650 1040 L 1660 1080 Z" fill="#050102"/>
+    <path d="M 200 1080 L 220 1030 L 240 1050 L 260 1010 L 280 1050 L 300 1040 L 320 1080 Z" fill="#050102"/>
   </g>
 
-  <!-- The Samurai Figure Silhouette -->
-  <g id="samurai-silhouette">
-    <!-- Figure Body and Cloak -->
-    <path d="M 980 420 C 960 450 930 520 940 580 C 950 630 950 720 960 790 L 1020 800 C 1030 750 1040 680 1060 620 C 1080 580 1090 520 1050 450 Z" fill="#0a0a0a"/>
-    
-    <!-- Legs -->
-    <path d="M 960 790 L 940 860 L 960 880 L 980 820 L 1000 800 Z" fill="#050505"/>
-    <path d="M 1020 800 L 1040 870 L 1080 880 L 1060 810 Z" fill="#050505"/>
-    
-    <!-- The Hat (Kasa) -->
-    <path d="M 900 440 C 930 420 1000 410 1100 420 L 1080 450 C 1020 460 950 460 910 460 Z" fill="#0a0a0a"/>
-    
-    <!-- Hat Top Point -->
-    <path d="M 990 380 L 1030 420 L 1000 425 L 970 415 Z" fill="#0a0a0a"/>
-    
-    <!-- Sword Scabbard / Handle (Pointing down-left) -->
-    <path d="M 940 650 L 800 790 L 810 800 L 950 660 Z" fill="#151515"/>
-    
-    <!-- Sword Blade Catch (Light reflection) -->
-    <path d="M 800 790 L 820 780 L 825 785 L 805 795 Z" fill="#e0e0e0" opacity="0.6"/>
-
-    <!-- Cape/Cloak Details (Jagged edges) -->
-    <path d="M 940 580 L 920 650 L 960 680 L 960 720 L 980 700 L 990 750 L 1010 720 L 1030 760 L 1050 700 Z" fill="#0a0a0a"/>
+  <g id="samurai-figure">
+    <path d="M 985 445 C 960 480 940 530 940 590 C 940 640 950 700 960 780 C 965 810 960 830 955 850 L 1020 850 C 1030 810 1040 750 1045 680 C 1055 600 1075 530 1050 470 C 1035 450 1015 445 985 445 Z" fill="#080608"/>
+    <path d="M 970 455 C 950 490 940 520 940 560 L 955 570 C 955 530 965 490 985 460 Z" fill="#0a0a0a"/>
+    <path d="M 1045 490 C 1060 520 1075 560 1065 610 C 1060 650 1050 700 1045 750 L 1030 760 L 1040 680 C 1050 620 1060 550 1045 490 Z" fill="#050505"/>
+    <path d="M 930 460 Q 1000 430 1085 445 L 1095 455 Q 1020 465 940 475 Z" fill="#050505"/>
+    <path d="M 970 395 L 1010 440 L 1085 445 Q 1050 420 1000 405 Z" fill="#080608"/>
+    <path d="M 970 395 L 930 460 Q 1000 440 1085 445 Z" fill="#0a0a0a"/>
+    <path d="M 975 385 L 1005 430 L 990 435 L 970 410 Z" fill="#050505"/>
+    <path d="M 960 460 Q 1000 450 1030 465 L 1020 485 L 980 485 Z" fill="#020202"/>
+    <path d="M 945 540 C 935 580 920 620 900 660 L 930 670 C 950 630 960 580 965 540 Z" fill="#080608"/>
+    <path d="M 920 640 L 780 790 L 795 805 L 935 655 Z" fill="#111111"/>
+    <path d="M 785 790 L 810 770 L 815 775 L 790 795 Z" fill="#555555" opacity="0.4"/>
+    <path d="M 915 645 Q 925 640 930 650 L 920 665 Q 910 655 915 645 Z" fill="#050505"/>
+    <path d="M 960 800 C 950 830 940 850 940 865 L 965 870 C 970 850 975 830 980 810 Z" fill="#050505"/>
+    <path d="M 1015 810 C 1030 840 1045 860 1060 875 L 1085 875 C 1070 850 1055 820 1040 790 Z" fill="#050505"/>
+    <path d="M 1045 610 C 1060 650 1070 700 1060 760 L 1035 780 L 1045 680 Z" fill="#0a0a0a"/>
+    <path d="M 980 700 L 990 750 L 1005 740 L 1000 690 Z" fill="#080608"/>
   </g>
 
-  <!-- Final Vignette Overlay to enhance focus -->
   <rect width="1920" height="1080" fill="url(#vignette)" pointer-events="none"/>
 </svg>
