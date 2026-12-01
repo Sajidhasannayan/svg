@@ -1,0 +1,400 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="skyBase" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a0609" />
+      <stop offset="22%" stop-color="#4d1118" />
+      <stop offset="44%" stop-color="#9e2426" />
+      <stop offset="60%" stop-color="#d94e3b" />
+      <stop offset="75%" stop-color="#801a1e" />
+      <stop offset="100%" stop-color="#140609" />
+    </linearGradient>
+
+    <radialGradient id="moonOuterBloom" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff8f0" stop-opacity="0.7" />
+      <stop offset="30%" stop-color="#ffbfa3" stop-opacity="0.42" />
+      <stop offset="62%" stop-color="#ff5e42" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#ff452b" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="moonCorona" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+      <stop offset="52%" stop-color="#ffe2d1" stop-opacity="0.65" />
+      <stop offset="82%" stop-color="#ff7859" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#ff5438" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="moonSphere" cx="44%" cy="38%" r="56%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="45%" stop-color="#fff0e6" />
+      <stop offset="78%" stop-color="#f7c4b2" />
+      <stop offset="95%" stop-color="#e38d7b" />
+      <stop offset="100%" stop-color="#c46354" />
+    </radialGradient>
+
+    <radialGradient id="moonInnerGlow" cx="48%" cy="44%" r="52%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.65" />
+      <stop offset="65%" stop-color="#ffd9c4" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#ff8c70" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="cloudShadow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#170407" />
+      <stop offset="65%" stop-color="#4a0d14" />
+      <stop offset="100%" stop-color="#8c1c20" />
+    </linearGradient>
+
+    <linearGradient id="cloudHighlight" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6e1419" />
+      <stop offset="55%" stop-color="#d63c31" />
+      <stop offset="100%" stop-color="#ff8c69" />
+    </linearGradient>
+
+    <linearGradient id="valleyGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff6a4d" stop-opacity="0.65" />
+      <stop offset="45%" stop-color="#a81d22" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#1a070b" stop-opacity="0.98" />
+    </linearGradient>
+
+    <linearGradient id="riverWater" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffd1bd" stop-opacity="0.9" />
+      <stop offset="40%" stop-color="#ff7e66" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#80161d" stop-opacity="0.65" />
+    </linearGradient>
+
+    <linearGradient id="mtnBack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#692329" />
+      <stop offset="100%" stop-color="#2b0d12" />
+    </linearGradient>
+
+    <linearGradient id="mtnLeftDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3d181e" />
+      <stop offset="45%" stop-color="#1f0a0e" />
+      <stop offset="100%" stop-color="#0d0406" />
+    </linearGradient>
+
+    <linearGradient id="snowLit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2c4be" />
+      <stop offset="60%" stop-color="#a65b5b" />
+      <stop offset="100%" stop-color="#4d2026" />
+    </linearGradient>
+
+    <linearGradient id="cliffTopLit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#784b49" />
+      <stop offset="50%" stop-color="#382022" />
+      <stop offset="100%" stop-color="#140a0c" />
+    </linearGradient>
+
+    <linearGradient id="cliffFaceShadow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0a0507" />
+      <stop offset="65%" stop-color="#1c1013" />
+      <stop offset="100%" stop-color="#3b2224" />
+    </linearGradient>
+
+    <linearGradient id="samuraiRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b0608" />
+      <stop offset="72%" stop-color="#1a0d10" />
+      <stop offset="100%" stop-color="#8c3b38" />
+    </linearGradient>
+
+    <linearGradient id="kasaHat" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#241315" />
+      <stop offset="60%" stop-color="#4d2829" />
+      <stop offset="100%" stop-color="#b85d52" />
+    </linearGradient>
+
+    <filter id="cloudNoise" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="4" seed="7" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="38" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <filter id="lunarSurfaceRelief" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.032" numOctaves="6" seed="21" result="relief" />
+      <feColorMatrix type="matrix" values="
+        0.45 0 0 0 0.48
+        0 0.28 0 0 0.34
+        0 0 0.26 0 0.32
+        0 0 0 0.42 0" in="relief" result="tintedRelief" />
+      <feComposite operator="in" in="tintedRelief" in2="SourceGraphic" />
+    </filter>
+
+    <filter id="craterShadowBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" />
+    </filter>
+
+    <filter id="outerBloomBlur" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="36" />
+    </filter>
+
+    <filter id="coronaBlur" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="16" />
+    </filter>
+
+    <filter id="mistBlur" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="9" />
+    </filter>
+
+    <clipPath id="moonClip">
+      <circle cx="1485" cy="285" r="178" />
+    </clipPath>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#skyBase)" />
+
+  <g id="full-moon">
+    <circle cx="1485" cy="285" r="390" fill="url(#moonOuterBloom)" filter="url(#outerBloomBlur)" />
+    <circle cx="1485" cy="285" r="255" fill="url(#moonCorona)" filter="url(#coronaBlur)" />
+    <circle cx="1485" cy="285" r="178" fill="url(#moonSphere)" />
+
+    <g clip-path="url(#moonClip)">
+      <circle cx="1485" cy="285" r="178" fill="#8f4540" filter="url(#lunarSurfaceRelief)" />
+
+      <g opacity="0.34" filter="url(#craterShadowBlur)">
+        <ellipse cx="1422" cy="232" rx="64" ry="44" transform="rotate(-18 1422 232)" fill="#9e524a" />
+        <ellipse cx="1445" cy="252" rx="38" ry="26" transform="rotate(12 1445 252)" fill="#873e38" />
+        <ellipse cx="1542" cy="258" rx="48" ry="66" transform="rotate(14 1542 258)" fill="#964c45" />
+        <ellipse cx="1468" cy="348" rx="74" ry="40" transform="rotate(8 1468 348)" fill="#9c5048" />
+        <ellipse cx="1552" cy="345" rx="42" ry="30" transform="rotate(-24 1552 345)" fill="#8a403a" />
+        <ellipse cx="1382" cy="312" rx="35" ry="48" transform="rotate(-10 1382 312)" fill="#914740" />
+      </g>
+
+      <g opacity="0.35">
+        <circle cx="1438" cy="218" r="22" fill="#823b35" filter="url(#craterShadowBlur)" />
+        <path d="M 1422 212 A 22 22 0 0 1 1456 208 A 20 20 0 0 0 1422 212 Z" fill="#fff7f0" opacity="0.7" />
+
+        <circle cx="1518" cy="226" r="15" fill="#7d3732" filter="url(#craterShadowBlur)" />
+        <path d="M 1507 221 A 15 15 0 0 1 1530 219 A 13 13 0 0 0 1507 221 Z" fill="#fff7f0" opacity="0.65" />
+
+        <circle cx="1404" cy="282" r="19" fill="#853c36" filter="url(#craterShadowBlur)" />
+        <path d="M 1390 276 A 19 19 0 0 1 1419 273 A 17 17 0 0 0 1390 276 Z" fill="#fff7f0" opacity="0.6" />
+
+        <circle cx="1488" cy="296" r="26" fill="#78342f" filter="url(#craterShadowBlur)" />
+        <path d="M 1469 288 A 26 26 0 0 1 1510 285 A 23 23 0 0 0 1469 288 Z" fill="#fff7f0" opacity="0.75" />
+
+        <circle cx="1564" cy="308" r="13" fill="#7d3732" filter="url(#craterShadowBlur)" />
+        <circle cx="1436" cy="366" r="18" fill="#7a3530" filter="url(#craterShadowBlur)" />
+        <path d="M 1423 360 A 18 18 0 0 1 1451 358 A 16 16 0 0 0 1423 360 Z" fill="#fff7f0" opacity="0.65" />
+
+        <circle cx="1516" cy="382" r="24" fill="#823b35" filter="url(#craterShadowBlur)" />
+        <path d="M 1498 374 A 24 24 0 0 1 1536 372 A 21 21 0 0 0 1498 374 Z" fill="#fff7f0" opacity="0.7" />
+
+        <circle cx="1474" cy="418" r="12" fill="#75312c" filter="url(#craterShadowBlur)" />
+        <circle cx="1548" cy="412" r="10" fill="#75312c" filter="url(#craterShadowBlur)" />
+        <circle cx="1412" cy="404" r="11" fill="#75312c" filter="url(#craterShadowBlur)" />
+      </g>
+
+      <g stroke="#fff9f2" stroke-linecap="round" opacity="0.28" filter="url(#craterShadowBlur)">
+        <line x1="1488" y1="296" x2="1445" y2="235" stroke-width="2.5" />
+        <line x1="1488" y1="296" x2="1545" y2="245" stroke-width="2" />
+        <line x1="1488" y1="296" x2="1535" y2="365" stroke-width="3" />
+        <line x1="1488" y1="296" x2="1442" y2="375" stroke-width="2" />
+        <line x1="1488" y1="296" x2="1412" y2="318" stroke-width="1.8" />
+      </g>
+
+      <circle cx="1485" cy="285" r="178" fill="url(#moonInnerGlow)" />
+    </g>
+
+    <circle cx="1485" cy="285" r="178" fill="none" stroke="#fffaf5" stroke-width="3" opacity="0.85" filter="url(#coronaBlur)" />
+    <circle cx="1485" cy="285" r="178" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.9" />
+  </g>
+
+  <g id="crimson-clouds">
+    <g filter="url(#cloudNoise)">
+      <path d="M -80 -40 L 1980 -40 L 1980 260 Q 1680 190 1420 230 T 880 270 T 340 240 L -80 310 Z" fill="url(#cloudShadow)" opacity="0.92" />
+      <path d="M 120 80 Q 380 40 620 110 T 1140 130 T 1680 90 L 1850 180 Q 1520 220 1220 195 T 640 230 T 120 190 Z" fill="url(#cloudHighlight)" opacity="0.72" />
+      <path d="M -60 180 Q 260 140 540 220 T 1120 250 T 1650 210 L 1960 260 L 1960 390 Q 1580 350 1240 380 T 580 360 T -60 410 Z" fill="#9c2224" opacity="0.65" />
+    </g>
+
+    <path d="M 1290 235 Q 1410 220 1540 232 T 1740 225 Q 1610 252 1460 248 T 1290 235 Z" fill="#c43b33" opacity="0.54" />
+    <path d="M 1260 315 Q 1430 298 1590 315 T 1790 308 Q 1630 335 1450 332 T 1260 315 Z" fill="#992226" opacity="0.68" />
+    <path d="M 1310 368 Q 1470 352 1640 368 T 1820 360 Q 1650 388 1480 382 T 1310 368 Z" fill="#d94638" opacity="0.6" />
+
+    <path d="M -40 420 Q 320 395 680 435 T 1380 425 T 1960 405 L 1960 560 L -40 560 Z" fill="#d94e3b" opacity="0.55" />
+  </g>
+
+  <g id="flying-birds" fill="#170609" opacity="0.9">
+    <path d="M 415 322 Q 422 318 428 320 L 424 300 Q 428 308 432 320 Q 442 321 452 324 Q 436 325 426 324 Q 418 325 410 326 Z" />
+    <path d="M 495 338 Q 502 335 508 336 L 505 322 Q 509 328 512 336 Q 521 337 528 339 Q 515 340 506 339 Z" />
+    <path d="M 548 348 Q 556 344 562 346 L 558 325 Q 563 333 567 346 Q 578 347 588 350 Q 571 351 560 350 Z" />
+    <path d="M 678 315 Q 686 310 692 313 L 689 292 Q 694 301 697 313 Q 708 314 718 317 Q 701 318 690 317 Z" />
+    <path d="M 632 355 Q 640 351 648 354 L 642 364 Q 646 358 650 355 Q 656 355 662 357 Z" />
+    <path d="M 595 385 Q 602 381 608 383 L 605 370 Q 609 376 612 383 Q 619 384 626 386 Z" />
+    <path d="M 642 398 Q 650 393 658 397 L 653 406 Q 656 400 660 398 Q 666 399 672 401 Z" />
+    <path d="M 678 375 Q 686 370 694 373 L 689 383 Q 693 377 697 375 Q 703 375 709 377 Z" />
+    <path d="M 705 408 Q 712 404 718 406 L 714 415 Q 717 409 721 407 Q 727 408 732 410 Z" />
+    <path d="M 755 352 Q 764 346 772 350 L 767 363 Q 771 355 776 351 Q 784 352 791 355 Z" />
+    <path d="M 756 392 Q 762 389 767 391 L 765 380 Q 768 385 770 391 Q 777 392 783 394 Z" />
+    <path d="M 792 385 Q 798 382 803 384 L 800 374 Q 803 379 805 384 Q 811 385 817 387 Z" />
+    <path d="M 868 382 Q 875 378 882 381 L 878 390 Q 881 385 885 382 Q 891 383 896 385 Z" />
+  </g>
+
+  <g id="distant-mountains">
+    <path d="M -20 530 L 120 450 L 240 505 L 380 440 L 520 495 L 670 455 L 820 500 L 980 460 L 1140 505 L 1320 465 L 1490 500 L 1660 445 L 1820 480 L 1940 440 L 1940 660 L -20 660 Z" fill="url(#mtnBack)" opacity="0.88" />
+
+    <polygon points="-20,560 40,360 115,470 185,320 275,465 315,410 385,515 445,455 540,565 620,415 725,535 840,435 960,555 1120,590 -20,740" fill="url(#mtnLeftDark)" />
+    <polygon points="185,320 235,395 215,415 245,445 205,455 185,385" fill="url(#snowLit)" opacity="0.85" />
+    <polygon points="40,360 78,425 58,440 72,468 42,450" fill="url(#snowLit)" opacity="0.7" />
+    <polygon points="315,410 355,465 335,480 352,502 320,475" fill="url(#snowLit)" opacity="0.75" />
+    <polygon points="620,415 675,478 650,492 668,518 625,470" fill="url(#snowLit)" opacity="0.8" />
+    <polygon points="840,435 895,492 872,508 885,528 845,482" fill="url(#snowLit)" opacity="0.72" />
+
+    <polygon points="1540,560 1655,435 1745,510 1845,380 1945,495 1945,680 1500,680" fill="#260c12" />
+    <polygon points="1845,380 1895,445 1875,460 1890,488 1848,440" fill="url(#snowLit)" opacity="0.75" />
+    <polygon points="1655,435 1702,485 1682,498 1695,518 1658,478" fill="url(#snowLit)" opacity="0.65" />
+
+    <rect x="0" y="530" width="1920" height="390" fill="url(#valleyGlow)" />
+
+    <path d="M 1185 575
+             Q 1135 582 1155 590
+             T 1085 604
+             T 1125 620
+             T 1020 638
+             T 1065 658
+             T 925 682
+             T 965 712
+             T 810 745
+             T 865 785
+             T 690 835
+             T 765 890
+             T 560 965
+             L 610 975
+             Q 815 900 735 842
+             T 905 788
+             T 845 746
+             T 995 712
+             T 950 682
+             T 1088 658
+             T 1042 638
+             T 1142 620
+             T 1102 604
+             T 1170 590
+             Q 1150 582 1198 575 Z" fill="url(#riverWater)" />
+
+    <ellipse cx="450" cy="790" rx="340" ry="45" fill="#783034" opacity="0.35" filter="url(#mistBlur)" />
+    <ellipse cx="960" cy="760" rx="420" ry="50" fill="#632226" opacity="0.38" filter="url(#mistBlur)" />
+  </g>
+
+  <g id="midground-terraces">
+    <path d="M -20 530 Q 180 565 360 630 T 680 740 L 820 845 L 540 960 L -20 980 Z" fill="#1c090d" />
+    <g stroke="#6b2b2c" stroke-width="2.5" fill="none" opacity="0.65">
+      <path d="M 145 685 Q 230 675 315 692" />
+      <path d="M 160 700 Q 250 690 345 708" />
+      <path d="M 175 716 Q 275 705 375 724" />
+      <path d="M 195 732 Q 295 720 398 740" />
+      <path d="M 220 748 Q 315 736 420 756" />
+      <path d="M 245 764 Q 335 752 440 772" />
+    </g>
+
+    <path d="M 1940 520 Q 1680 560 1440 620 T 1040 725 L 980 865 L 1360 960 L 1940 960 Z" fill="#210b0f" />
+    <g stroke="#7a3232" stroke-width="2" fill="none" opacity="0.6">
+      <path d="M 1120 695 Q 1185 685 1245 700" />
+      <path d="M 1105 710 Q 1175 700 1240 715" />
+      <path d="M 1090 725 Q 1165 715 1235 730" />
+      <path d="M 1080 740 Q 1155 730 1225 745" />
+    </g>
+
+    <g fill="#0e0406">
+      <polygon points="1260,665 1267,642 1274,665" />
+      <polygon points="1276,662 1284,636 1292,662" />
+      <polygon points="1294,658 1301,634 1308,658" />
+      <polygon points="1312,655 1320,628 1328,655" />
+      <polygon points="1330,652 1337,628 1344,652" />
+      <polygon points="1348,648 1356,622 1364,648" />
+    </g>
+  </g>
+
+  <g id="foreground-cliff">
+    <path d="M -20 620 L 65 735 L 135 845 L 220 965 L 285 1080 L -20 1080 Z" fill="#090305" />
+
+    <path d="M 1010 1080
+             L 1065 985
+             L 1185 955
+             L 1245 925
+             L 1248 795
+             L 1315 765
+             L 1465 752
+             L 1635 725
+             L 1765 655
+             L 1855 535
+             L 1915 475
+             L 1945 485
+             L 1945 1080 Z" fill="url(#cliffFaceShadow)" />
+
+    <polygon points="1248,795 1315,765 1475,755 1625,775 1565,815 1395,825 1275,812" fill="url(#cliffTopLit)" />
+
+    <polygon points="1248,795 1275,812 1295,945 1245,925" fill="#14090b" />
+    <polygon points="1275,812 1395,825 1415,965 1295,945" fill="#2b1719" />
+    <polygon points="1395,825 1565,815 1595,985 1415,965" fill="#1c0e10" />
+    <polygon points="1565,815 1685,785 1745,955 1595,985" fill="#361d1f" />
+    <polygon points="1855,535 1915,475 1935,695 1825,735" fill="#593333" />
+    <polygon points="1765,655 1855,535 1825,735 1715,775" fill="#291417" />
+
+    <g stroke="#080304" stroke-width="3" fill="none">
+      <path d="M 1275 812 L 1395 825 L 1565 815 L 1665 785" />
+      <path d="M 1345 820 L 1330 895 L 1365 955" />
+      <path d="M 1475 820 L 1495 905 L 1465 975" />
+      <path d="M 1615 805 L 1645 885 L 1615 970" />
+      <path d="M 1885 505 L 1865 625 L 1895 715" />
+    </g>
+
+    <g fill="#0c0406">
+      <path d="M 1215 945 Q 1195 905 1165 885" stroke="#1f0d10" stroke-width="6" fill="none" />
+      <ellipse cx="1145" cy="878" rx="45" ry="12" />
+      <ellipse cx="1185" cy="868" rx="38" ry="10" />
+      <ellipse cx="1125" cy="892" rx="32" ry="9" />
+    </g>
+    <g fill="#120608">
+      <path d="M 1735 675 Q 1732 645 1728 625" stroke="#240f12" stroke-width="5" fill="none" />
+      <ellipse cx="1728" cy="618" rx="42" ry="10" />
+      <ellipse cx="1705" cy="632" rx="34" ry="8" />
+      <ellipse cx="1752" cy="630" rx="32" ry="8" />
+    </g>
+  </g>
+
+  <g id="samurai-warrior">
+    <ellipse cx="1485" cy="798" rx="68" ry="10" fill="#080304" opacity="0.85" />
+
+    <polygon points="1378,512 1625,638 1621,645 1374,519" fill="#0a0507" />
+    <polygon points="1378,512 1435,541 1432,546 1375,517" fill="#4a2526" />
+    <polygon points="1375,552 1605,692 1600,699 1370,559" fill="#080406" />
+    <polygon points="1375,552 1425,582 1421,588 1371,558" fill="#592c2d" />
+    <polygon points="1425,585 1572,718 1566,723 1419,590" fill="#0c0608" />
+    <polygon points="1566,723 1572,718 1564,711 1559,716" fill="#9c524d" />
+
+    <circle cx="1418" cy="576" r="10" fill="#170b0d" />
+    <path d="M 1414 585 L 1365 655 M 1416 585 L 1392 668" stroke="#14090b" stroke-width="2" />
+
+    <path d="M 1442 630 L 1430 695 L 1445 705 L 1442 775 L 1420 792 L 1468 794 L 1468 775 L 1472 702 L 1482 635 Z" fill="#12080a" />
+    <path d="M 1495 630 L 1548 688 L 1532 705 L 1545 772 L 1562 786 L 1518 788 L 1516 770 L 1502 705 L 1478 640 Z" fill="#170a0d" />
+    <path d="M 1465 705 L 1464 775 M 1528 705 L 1541 772" stroke="#6e3533" stroke-width="2.5" />
+
+    <path d="M 1445 435 L 1522 435 L 1535 555 L 1525 635 L 1435 635 L 1432 545 Z" fill="#14090b" />
+    <rect x="1434" y="548" width="94" height="24" rx="4" fill="#241013" />
+    <path d="M 1434 554 L 1528 554 M 1434 564 L 1528 564" stroke="#592929" stroke-width="1.5" />
+
+    <path d="M 1442 430
+             Q 1485 422 1528 432
+             L 1572 485
+             Q 1605 535 1638 565
+             L 1622 572
+             L 1634 592
+             L 1608 585
+             L 1612 608
+             L 1585 592
+             L 1575 612
+             L 1545 585
+             L 1522 560
+             L 1455 535
+             L 1432 485 Z" fill="url(#samuraiRim)" />
+
+    <path d="M 1495 432 Q 1545 495 1625 568" stroke="#9e4742" stroke-width="2.5" fill="none" opacity="0.8" />
+    <path d="M 1478 442 Q 1525 510 1595 588" stroke="#5c2625" stroke-width="2" fill="none" />
+    <path d="M 1462 452 Q 1502 515 1562 595" stroke="#3b1718" stroke-width="2" fill="none" />
+
+    <rect x="1468" y="405" width="32" height="28" fill="#0d0507" />
+    <path d="M 1468 408 Q 1482 426 1496 408" stroke="#4d2424" stroke-width="2" fill="none" />
+    <path d="M 1412 405 Q 1484 418 1556 404 L 1488 352 Q 1484 349 1480 352 Z" fill="url(#kasaHat)" />
+    <path d="M 1484 351 L 1556 404 L 1548 405 L 1483 355 Z" fill="#e07b6c" opacity="0.75" />
+    <path d="M 1412 405 Q 1484 416 1556 404" stroke="#6e3330" stroke-width="2" fill="none" />
+  </g>
+</svg>
+      
